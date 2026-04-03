@@ -8,4 +8,4 @@ Projeto desenvolvido com HTML, CSS e JavaScript.
 - Interface estilo Spotify
 
 ## Acesse o projeto:
-https://seunome.github.io/spotify-clone/# spotify-clone
+https://thaisterezinha.github.io/spotify-clone/
