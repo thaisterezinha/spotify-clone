@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <title>Spotify Clone</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <div class="container">
+
+    <!-- MENU LATERAL -->
+    <aside class="sidebar">
+      <h2>Spotify</h2>
+      <ul>
+        <li>🏠 Início</li>
+        <li>🔍 Buscar</li>
+        <li>📚 Sua Biblioteca</li>
+      </ul>
+    </aside>
+
+    <!-- CONTEÚDO -->
+    <main class="content">
+      <h1>Bem vindos</h1>
+
+      <div class="cards">
+
+        <div class="card" onclick="trocarMusica('musicas/musica1.mp3', 'Playlist 1', 'Artista 1')">
+          <img src="img.1.png" alt="">
+          <p>Playlist 1</p>
+        </div>
+
+        <div class="card" onclick="trocarMusica('musicas/musica2.mp3', 'Playlist 2', 'Artista 2')">
+          <img src="img.2.png" alt="">
+          <p>Playlist 2</p>
+        </div>
+
+        <div class="card" onclick="trocarMusica('musicas/musica3.mp3', 'Playlist 3', 'Artista 3')">
+          <img src="img.3.png" alt="">
+          <p>Playlist 3</p>
+        </div>
+
+        <div class="card" onclick="trocarMusica('musicas/musica4.mp3', 'Daily Mix 1', 'Vários artistas')">
+          <img src="img.5.png" alt="">
+          <h4>Daily Mix 1</h4>
+          <p>Músicas que você curte</p>
+        </div>
+
+      </div>
+    </main>
+
+  </div>
+
+  <!-- PLAYER -->
+  <footer class="player">
+
+    <!-- ESQUERDA -->
+    <div class="player-left">
+      <img src="" alt="">
+      <div>
+        <p>Espresso</p>
+        <span>Sabrina Carpenter</span>
+      </div>
+    </div>
+
+    <!-- CENTRO -->
+    <div class="player-center">
+      <button>⏮</button>
+      <button class="play">▶</button>
+      <button>⏭</button>
+    </div>
+
+    <!-- PROGRESSO -->
+    <input type="range" id="progress" value="0">
+
+    <!-- DIREITA -->
+    <div class="player-right">
+      <span>🔊</span>
+    </div>
+
+  </footer>
+
+  <!-- AUDIO -->
+  <audio id="audioPlayer" src="music1.mp3"></audio>
+
+  <!-- SCRIPT -->
+  <script src="script.js"></script>
+
+</body>
+</html>

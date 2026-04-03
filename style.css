@@ -1,0 +1,145 @@
+:root {
+  --bg: #121212;
+  --sidebar: #000000;
+  --card: #181818;
+  --hover: #282828;
+  --green: #1db954;
+  --text: #ffffff;
+  --subtext: #b3b3b3;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: var(--bg);
+  color: var(--text);
+}
+
+/* CONTAINER */
+.container {
+  display: flex;
+}
+
+/* SIDEBAR */
+.sidebar {
+  width: 230px;
+  background-color: var(--sidebar);
+  height: 100vh;
+  padding: 20px;
+}
+
+.sidebar h2 {
+  color: var(--green);
+}
+
+.sidebar ul {
+  list-style: none;
+  padding: 0;
+}
+
+.sidebar li {
+  margin: 15px 0;
+  cursor: pointer;
+  color: var(--subtext);
+  transition: 0.2s;
+}
+
+.sidebar li:hover {
+  color: var(--text);
+}
+
+/* CONTEÚDO */
+.content {
+  padding: 20px;
+  flex: 1;
+}
+
+/* CARDS (GRID PROFISSIONAL) */
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+  gap: 20px;
+}
+
+/* CARD */
+.card {
+  background-color: var(--card);
+  padding: 15px;
+  border-radius: 8px;
+  text-align: center;
+  transition: 0.3s;
+}
+
+.card:hover {
+  background-color: var(--hover);
+  transform: scale(1.05);
+}
+
+.card img {
+  width: 100%;
+  border-radius: 5px;
+}
+
+/* PLAYER */
+.player {
+  position: fixed;
+  bottom: 0;
+  width: 100%;
+  background-color: #181818;
+  border-top: 1px solid #282828;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 20px;
+}
+
+/* ESQUERDA */
+.player-left {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.player-left img {
+  width: 50px;
+}
+
+.player-left span {
+  color: var(--subtext);
+  font-size: 12px;
+}
+
+/* CENTRO */
+.player-center {
+  display: flex;
+  gap: 15px;
+}
+
+.player-center button {
+  background: none;
+  border: none;
+  color: white;
+  font-size: 18px;
+  cursor: pointer;
+}
+
+/* DIREITA */
+.player-right {
+  color: white;
+}
+
+/* BARRA DE PROGRESSO */
+#progress {
+  width: 200px;
+}
+
+/* RESPONSIVO */
+@media (max-width: 768px) {
+  .sidebar {
+    display: none;
+  }
+
+  .cards {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
